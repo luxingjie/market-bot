@@ -1,0 +1,8 @@
+.env
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+newsbot.out.log
+newsbot.err.log
+docs/

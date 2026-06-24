@@ -1,0 +1,232 @@
+{
+  "feeds": [
+    {
+      "name": "Google News Top Stories",
+      "category": "front_page",
+      "url": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+      "weight": 2
+    },
+    {
+      "name": "Google News World",
+      "category": "geopolitics",
+      "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+      "weight": 1
+    },
+    {
+      "name": "Google News Business",
+      "category": "markets",
+      "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+      "weight": 1
+    },
+    {
+      "name": "Google News Technology",
+      "category": "ai_technology",
+      "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en",
+      "weight": 1
+    },
+    {
+      "name": "Google News AI Search",
+      "category": "ai_technology",
+      "url": "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20AI%20OR%20Nvidia%20OR%20OpenAI%20OR%20semiconductors%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": -4
+    },
+    {
+      "name": "Google News Data Center Power Search",
+      "category": "markets",
+      "url": "https://news.google.com/rss/search?q=%22data%20center%22%20OR%20datacenter%20OR%20%22AI%20power%22%20OR%20%22power%20grid%22%20OR%20%22energy%20storage%22%20OR%20%22battery%20storage%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": 4
+    },
+    {
+      "name": "Google News AI Infrastructure Search",
+      "category": "ai_technology",
+      "url": "https://news.google.com/rss/search?q=AI%20infrastructure%20OR%20AI%20data%20center%20OR%20Nvidia%20OR%20cloud%20capex%20OR%20semiconductors%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": 6
+    },
+    {
+      "name": "Google News AI Optical HBM Search",
+      "category": "ai_technology",
+      "url": "https://news.google.com/rss/search?q=%22AI%20chip%22%20OR%20GPU%20OR%20HBM%20OR%20%22high%20bandwidth%20memory%22%20OR%20%22optical%20module%22%20OR%20%22optical%20transceiver%22%20OR%20%22silicon%20photonics%22%20OR%20CPO%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": 7
+    },
+    {
+      "name": "Google News China AI Optical HBM Search",
+      "category": "ai_technology",
+      "url": "https://news.google.com/rss/search?q=AI%E8%8A%AF%E7%89%87%20OR%20%E7%AE%97%E5%8A%9B%E8%8A%AF%E7%89%87%20OR%20%E5%85%89%E6%A8%A1%E5%9D%97%20OR%20%E5%85%89%E9%80%9A%E4%BF%A1%20OR%20CPO%20OR%20%E7%A1%85%E5%85%89%20OR%20HBM%20OR%20%E9%AB%98%E5%B8%A6%E5%AE%BD%E5%86%85%E5%AD%98%20OR%20%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%20when%3A1d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "weight": 8
+    },
+    {
+      "name": "Google News Semiconductors Search",
+      "category": "ai_technology",
+      "url": "https://news.google.com/rss/search?q=semiconductor%20OR%20chips%20OR%20Nvidia%20OR%20TSMC%20OR%20ASML%20OR%20export%20controls%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": 6
+    },
+    {
+      "name": "Google News Power Grid Search",
+      "category": "markets",
+      "url": "https://news.google.com/rss/search?q=power%20grid%20OR%20electricity%20demand%20OR%20power%20equipment%20OR%20grid%20construction%20OR%20transformer%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": 6
+    },
+    {
+      "name": "Google News Nuclear Uranium Search",
+      "category": "markets",
+      "url": "https://news.google.com/rss/search?q=nuclear%20power%20OR%20uranium%20OR%20data%20center%20power%20OR%20Constellation%20Energy%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": 5
+    },
+    {
+      "name": "Google News Battery Storage Search",
+      "category": "markets",
+      "url": "https://news.google.com/rss/search?q=energy%20storage%20OR%20battery%20storage%20OR%20lithium%20battery%20OR%20grid%20battery%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": 8
+    },
+    {
+      "name": "Google News China New Energy Equipment Search",
+      "category": "markets",
+      "url": "https://news.google.com/rss/search?q=%E6%96%B0%E8%83%BD%E6%BA%90%20OR%20%E7%94%B5%E5%8A%9B%E8%AE%BE%E5%A4%87%20OR%20%E5%85%89%E4%BC%8F%20OR%20%E9%A3%8E%E7%94%B5%20OR%20%E5%82%A8%E8%83%BD%20OR%20%E9%80%86%E5%8F%98%E5%99%A8%20OR%20%E7%89%B9%E9%AB%98%E5%8E%8B%20OR%20%E5%8F%98%E5%8E%8B%E5%99%A8%20when%3A1d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "weight": 9
+    },
+    {
+      "name": "Google News China EV Smart Auto Search",
+      "category": "markets",
+      "url": "https://news.google.com/rss/search?q=%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%20OR%20%E7%94%B5%E5%8A%A8%E8%BD%A6%20OR%20%E6%99%BA%E8%83%BD%E9%A9%BE%E9%A9%B6%20OR%20%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%20OR%20%E6%AF%94%E4%BA%9A%E8%BF%AA%20OR%20%E7%89%B9%E6%96%AF%E6%8B%89%20OR%20%E9%94%82%E7%94%B5%E6%B1%A0%20when%3A1d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "weight": 9
+    },
+    {
+      "name": "Google News EV Auto Chain Search",
+      "category": "markets",
+      "url": "https://news.google.com/rss/search?q=electric%20vehicle%20OR%20EV%20OR%20Tesla%20OR%20BYD%20OR%20autonomous%20driving%20OR%20smart%20driving%20OR%20auto%20sales%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": 5
+    },
+    {
+      "name": "Google News China AI Infrastructure Search",
+      "category": "ai_technology",
+      "url": "https://news.google.com/rss/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%20OR%20%E7%AE%97%E5%8A%9B%20OR%20%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20OR%20%E5%8D%8A%E5%AF%BC%E4%BD%93%20OR%20%E7%94%B5%E7%BD%91%20OR%20%E5%82%A8%E8%83%BD%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": 9
+    },
+    {
+      "name": "Google News Geopolitics Search",
+      "category": "geopolitics",
+      "url": "https://news.google.com/rss/search?q=geopolitics%20OR%20sanctions%20OR%20tariffs%20OR%20Taiwan%20OR%20Ukraine%20OR%20Middle%20East%20when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "weight": -2
+    },
+    {
+      "name": "NewsNow CLS Hot",
+      "category": "markets",
+      "url": "https://newsnow.busiyi.world/api/s?id=cls-hot&latest=1",
+      "weight": 11
+    },
+    {
+      "name": "NewsNow WallstreetCN Hot",
+      "category": "markets",
+      "url": "https://newsnow.busiyi.world/api/s?id=wallstreetcn-hot&latest=1",
+      "weight": 11
+    },
+    {
+      "name": "NewsNow WallstreetCN Quick",
+      "category": "markets",
+      "url": "https://newsnow.busiyi.world/api/s?id=wallstreetcn-quick&latest=1",
+      "weight": 10
+    },
+    {
+      "name": "NewsNow Jin10",
+      "category": "markets",
+      "url": "https://newsnow.busiyi.world/api/s?id=jin10&latest=1",
+      "weight": 10
+    },
+    {
+      "name": "NewsNow Xueqiu",
+      "category": "markets",
+      "url": "https://newsnow.busiyi.world/api/s?id=xueqiu&latest=1",
+      "weight": 8
+    },
+    {
+      "name": "NewsNow Gelonghui",
+      "category": "markets",
+      "url": "https://newsnow.busiyi.world/api/s?id=gelonghui&latest=1",
+      "weight": 8
+    },
+    {
+      "name": "NewsNow Baidu Hot Search",
+      "category": "front_page",
+      "url": "https://newsnow.busiyi.world/api/s?id=baidu&latest=1",
+      "weight": 6
+    },
+    {
+      "name": "NewsNow The Paper",
+      "category": "geopolitics",
+      "url": "https://newsnow.busiyi.world/api/s?id=thepaper&latest=1",
+      "weight": 8
+    },
+    {
+      "name": "NewsNow Weibo",
+      "category": "front_page",
+      "url": "https://newsnow.busiyi.world/api/s?id=weibo&latest=1",
+      "weight": 5
+    },
+    {
+      "name": "NewsNow Toutiao",
+      "category": "front_page",
+      "url": "https://newsnow.busiyi.world/api/s?id=toutiao&latest=1",
+      "weight": 6
+    },
+    {
+      "name": "Yahoo Finance News",
+      "category": "markets",
+      "url": "https://finance.yahoo.com/news/rssindex",
+      "weight": 3
+    },
+    {
+      "name": "Bloomberg Markets",
+      "category": "markets",
+      "url": "https://feeds.bloomberg.com/markets/news.rss",
+      "weight": 8
+    },
+    {
+      "name": "Bloomberg Technology",
+      "category": "ai_technology",
+      "url": "https://feeds.bloomberg.com/technology/news.rss",
+      "weight": 8
+    },
+    {
+      "name": "Bloomberg Politics",
+      "category": "geopolitics",
+      "url": "https://feeds.bloomberg.com/politics/news.rss",
+      "weight": 8
+    },
+    {
+      "name": "Bloomberg Economics",
+      "category": "markets",
+      "url": "https://feeds.bloomberg.com/economics/news.rss",
+      "weight": 8
+    },
+    {
+      "name": "WSJ World",
+      "category": "geopolitics",
+      "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+      "weight": 8
+    },
+    {
+      "name": "WSJ Markets",
+      "category": "markets",
+      "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "weight": 8
+    },
+    {
+      "name": "TechCrunch AI",
+      "category": "ai_technology",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "weight": 5
+    },
+    {
+      "name": "MIT Technology Review AI",
+      "category": "ai_technology",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+      "weight": 6
+    },
+    {
+      "name": "The Verge",
+      "category": "ai_technology",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "weight": 4
+    }
+  ]
+}

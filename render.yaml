@@ -1,0 +1,62 @@
+services:
+  - type: worker
+    name: gary-newsbot
+    runtime: python
+    plan: starter
+    region: singapore
+    numInstances: 1
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -u -m gary_news_bot serve
+    autoDeployTrigger: commit
+    maxShutdownDelaySeconds: 60
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.9.6"
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: TELEGRAM_CHAT_IDS
+        sync: false
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: DEEPSEEK_MODEL
+        value: deepseek-v4-pro
+      - key: DEEPSEEK_BASE_URL
+        value: https://api.deepseek.com
+      - key: DEEPSEEK_CURATE_NEWS
+        value: "true"
+      - key: DEEPSEEK_CURATION_MAX_ITEMS
+        value: "80"
+      - key: DEEPSEEK_TIMEOUT_SECONDS
+        value: "180"
+      - key: NEWS_TIME
+        value: "08:00"
+      - key: MARKET_RECAP_ENABLED
+        value: "true"
+      - key: MARKET_RECAP_TIME
+        value: "16:30"
+      - key: MARKET_RECAP_LOOKBACK_HOURS
+        value: "8"
+      - key: NEWS_TIMEZONE
+        value: "Asia/Shanghai"
+      - key: NEWS_WEEKDAYS
+        value: "mon,tue,wed,thu,fri"
+      - key: NEWS_LOOKBACK_HOURS
+        value: "36"
+      - key: NEWS_MAX_ITEMS
+        value: "240"
+      - key: NEWS_FETCH_ARTICLE_TEXT
+        value: "true"
+      - key: NEWS_ARTICLE_TEXT_MAX_ITEMS
+        value: "50"
+      - key: NEWS_ARTICLE_TEXT_MAX_CHARS
+        value: "1600"
+      - key: NEWS_ARTICLE_TEXT_MIN_SUCCESS_RATIO
+        value: "0.30"
+      - key: NEWS_ARTICLE_TEXT_MAX_ATTEMPTS
+        value: "80"
+      - key: NEWS_LANGUAGE
+        value: "zh-CN"
+      - key: MARKET_MOVE_THRESHOLD_PCT
+        value: "1.5"
